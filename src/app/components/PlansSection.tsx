@@ -17,6 +17,15 @@ const PROVIDER_TABS = [
     initial: "J",
     gradient: "linear-gradient(135deg, #0B57D0, #4A90E2)",
   },
+
+  {
+    id: "jioairfiber",
+    label: "Jio AirFiber",
+    color: "#7C3AED",
+    initial: "A",
+    gradient: "linear-gradient(135deg, #7C3AED, #A855F7)",
+  },
+
   {
     id: "airtel",
     label: "Airtel Xstream",
@@ -24,6 +33,7 @@ const PROVIDER_TABS = [
     initial: "A",
     gradient: "linear-gradient(135deg, #FF2D20, #FF6B35)",
   },
+
   {
     id: "gtpl",
     label: "GTPL",
@@ -31,6 +41,7 @@ const PROVIDER_TABS = [
     initial: "G",
     gradient: "linear-gradient(135deg, #10B981, #059669)",
   },
+
   {
     id: "you",
     label: "You Broadband",
@@ -40,18 +51,7 @@ const PROVIDER_TABS = [
   },
 ];
 
-const PLANS: Record<
-  string,
-  Array<{
-    name: string;
-    speed: string;
-    price: string;
-    data: string;
-    ott: string[];
-    features: string[];
-    recommended: boolean;
-  }>
-> = {
+const PLANS = {
   jio: [
     {
       name: "JioFiber Smart",
@@ -68,6 +68,7 @@ const PLANS: Record<
       ],
       recommended: false,
     },
+
     {
       name: "JioFiber Plus",
       speed: "100 Mbps",
@@ -83,6 +84,7 @@ const PLANS: Record<
       ],
       recommended: true,
     },
+
     {
       name: "JioFiber Premium",
       speed: "150 Mbps",
@@ -98,6 +100,7 @@ const PLANS: Record<
       ],
       recommended: false,
     },
+
     {
       name: "JioFiber Max",
       speed: "300 Mbps",
@@ -109,6 +112,104 @@ const PLANS: Record<
         "Unlimited Data",
         "Smart Router",
         "VIP Support",
+      ],
+      recommended: false,
+    },
+  ],
+
+  jioairfiber: [
+    {
+      name: "Jio AirFiber 30",
+      speed: "30 Mbps",
+      price: "₹599",
+      data: "Unlimited",
+      ott: [
+        "JioCinema",
+        "Disney+ Hotstar",
+        "SonyLiv",
+        "Zee5",
+        "Netflix",
+        "Amazon Prime Lite",
+      ],
+      features: [
+        "AirFiber Technology",
+        "30 Mbps Speed",
+        "Unlimited Data",
+        "13 OTT Apps",
+        "WiFi Included",
+        "800+ TV Channels",
+      ],
+      recommended: false,
+    },
+
+    {
+      name: "Jio AirFiber 30 Plus",
+      speed: "30 Mbps",
+      price: "₹888",
+      data: "Unlimited",
+      ott: [
+        "JioCinema",
+        "Disney+ Hotstar",
+        "SonyLiv",
+        "Zee5",
+        "Netflix",
+        "Amazon Prime Lite",
+      ],
+      features: [
+        "AirFiber Technology",
+        "30 Mbps Speed",
+        "Unlimited Data",
+        "Premium OTT Bundle",
+        "Free Installation",
+        "Smart WiFi",
+      ],
+      recommended: false,
+    },
+
+    {
+      name: "Jio AirFiber 100",
+      speed: "100 Mbps",
+      price: "₹899",
+      data: "Unlimited",
+      ott: [
+        "JioCinema",
+        "Disney+ Hotstar",
+        "SonyLiv",
+        "Zee5",
+        "Netflix",
+        "Amazon Prime Lite",
+      ],
+      features: [
+        "AirFiber Technology",
+        "100 Mbps Speed",
+        "Unlimited Data",
+        "13 OTT Apps",
+        "HD Streaming",
+        "Free Installation",
+      ],
+      recommended: true,
+    },
+
+    {
+      name: "Jio AirFiber Max",
+      speed: "100 Mbps",
+      price: "₹1199",
+      data: "Unlimited",
+      ott: [
+        "JioCinema",
+        "Disney+ Hotstar",
+        "SonyLiv",
+        "Zee5",
+        "Netflix",
+        "Amazon Prime Lite",
+      ],
+      features: [
+        "AirFiber Technology",
+        "100 Mbps Speed",
+        "Unlimited Data",
+        "Premium OTT Bundle",
+        "Priority Support",
+        "Smart WiFi Router",
       ],
       recommended: false,
     },
@@ -130,6 +231,7 @@ const PLANS: Record<
       ],
       recommended: false,
     },
+
     {
       name: "Airtel Entertainment",
       speed: "100 Mbps",
@@ -145,6 +247,7 @@ const PLANS: Record<
       ],
       recommended: false,
     },
+
     {
       name: "Airtel Advanced",
       speed: "200 Mbps",
@@ -166,6 +269,7 @@ const PLANS: Record<
       ],
       recommended: true,
     },
+
     {
       name: "Airtel Advanced 300",
       speed: "300 Mbps",
@@ -187,6 +291,7 @@ const PLANS: Record<
       ],
       recommended: false,
     },
+
     {
       name: "Airtel Ultra",
       speed: "1 Gbps",
@@ -227,6 +332,7 @@ const PLANS: Record<
       ],
       recommended: false,
     },
+
     {
       name: "GTPL Popular",
       speed: "80 Mbps",
@@ -243,6 +349,7 @@ const PLANS: Record<
       ],
       recommended: true,
     },
+
     {
       name: "GTPL Perfect",
       speed: "100 Mbps",
@@ -259,6 +366,7 @@ const PLANS: Record<
       ],
       recommended: false,
     },
+
     {
       name: "GTPL Turbo",
       speed: "150 Mbps",
@@ -275,6 +383,7 @@ const PLANS: Record<
       ],
       recommended: false,
     },
+
     {
       name: "GTPL Mega",
       speed: "200 Mbps",
@@ -291,6 +400,7 @@ const PLANS: Record<
       ],
       recommended: false,
     },
+
     {
       name: "GTPL Family Pack",
       speed: "300 Mbps",
@@ -325,6 +435,7 @@ const PLANS: Record<
       ],
       recommended: false,
     },
+
     {
       name: "You Standard",
       speed: "40 Mbps",
@@ -339,6 +450,7 @@ const PLANS: Record<
       ],
       recommended: true,
     },
+
     {
       name: "You 60",
       speed: "60 Mbps",
@@ -353,6 +465,7 @@ const PLANS: Record<
       ],
       recommended: false,
     },
+
     {
       name: "You Premium",
       speed: "100 Mbps",
@@ -367,6 +480,7 @@ const PLANS: Record<
       ],
       recommended: false,
     },
+
     {
       name: "You Premium 200",
       speed: "200 Mbps",
@@ -383,9 +497,9 @@ const PLANS: Record<
     },
   ],
 };
-
 export function PlansSection() {
-  const [activeTab, setActiveTab] = useState("jio");
+  const [activeTab, setActiveTab] =
+  useState<keyof typeof PLANS>("jio");
 
   const activeProvider = PROVIDER_TABS.find(
     (t) => t.id === activeTab
@@ -748,4 +862,4 @@ export function PlansSection() {
       </div>
     </section>
   );
-}
+} 

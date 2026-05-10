@@ -122,12 +122,12 @@ export function OTTSection() {
           </p>
         </div>
 
-        {/* OTT Grid */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+        {/* TOP ROW */}
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 place-items-center">
           {OTT_PLATFORMS.map((platform) => (
             <div
               key={platform.name}
-              className="relative rounded-2xl p-5 flex flex-col items-center gap-3 cursor-pointer transition-all duration-300"
+              className="relative rounded-2xl p-4 w-[150px] flex flex-col items-center gap-3 cursor-pointer transition-all duration-300"
               style={{
                 background:
                   hovered === platform.name
@@ -168,14 +168,14 @@ export function OTTSection() {
                 }}
               >
                 <img
-  src={platform.logo}
-  alt={platform.name}
-  className={`object-contain ${
-    platform.name === "JioCinema"
-      ? "w-12 h-12 scale-150"
-      : "w-8 h-8"
-  }`}
-/>
+                  src={platform.logo}
+                  alt={platform.name}
+                  className={`object-contain transition-all duration-300 ${
+                    platform.name === "JioCinema"
+                      ? "w-12 h-12 scale-150"
+                      : "w-8 h-8"
+                  }`}
+                />
               </div>
 
               {/* Name */}
@@ -218,6 +218,104 @@ export function OTTSection() {
               )}
             </div>
           ))}
+        </div>
+
+        {/* MANY MORE CARD */}
+        <div className="flex justify-center mt-6">
+          <div
+            className="relative rounded-2xl p-4 w-[150px] flex flex-col items-center gap-3 cursor-pointer transition-all duration-300"
+            style={{
+              background:
+                hovered === "& Many More"
+                  ? "#0B1220"
+                  : "#FFFFFF",
+
+              border:
+                hovered === "& Many More"
+                  ? "1.5px solid rgba(37,99,235,0.5)"
+                  : "1.5px solid rgba(0,0,0,0.07)",
+
+              boxShadow:
+                hovered === "& Many More"
+                  ? "0 20px 60px rgba(37,99,235,0.35)"
+                  : "0 2px 12px rgba(0,0,0,0.05)",
+
+              transform:
+                hovered === "& Many More"
+                  ? "translateY(-6px) scale(1.03)"
+                  : "translateY(0) scale(1)",
+            }}
+            onMouseEnter={() => setHovered("& Many More")}
+            onMouseLeave={() => setHovered(null)}
+          >
+            {/* Logo */}
+            <div
+              className="w-14 h-14 rounded-2xl flex items-center justify-center transition-all duration-300"
+              style={{
+                background:
+                  hovered === "& Many More"
+                    ? "linear-gradient(135deg, #2563EB, #60A5FA)"
+                    : "rgba(37,99,235,0.12)",
+
+                boxShadow:
+                  hovered === "& Many More"
+                    ? "0 8px 24px rgba(37,99,235,0.35)"
+                    : "none",
+              }}
+            >
+              <div
+                className="text-3xl font-bold transition-all duration-300"
+                style={{
+                  color:
+                    hovered === "& Many More"
+                      ? "#FFFFFF"
+                      : "#2563EB",
+                }}
+              >
+                ✨
+              </div>
+            </div>
+
+            {/* Text */}
+            <div className="text-center">
+              <div
+                className="font-semibold text-sm transition-colors duration-300"
+                style={{
+                  fontFamily: "'Inter', sans-serif",
+                  color:
+                    hovered === "& Many More"
+                      ? "white"
+                      : "#1a1a2e",
+                }}
+              >
+                & Many More
+              </div>
+
+              <div
+                className="text-xs mt-0.5 transition-colors duration-300"
+                style={{
+                  fontFamily: "'Inter', sans-serif",
+                  color:
+                    hovered === "& Many More"
+                      ? "#60A5FA"
+                      : "#9ca3af",
+                }}
+              >
+                50+ OTT Apps
+              </div>
+            </div>
+
+            {/* Glow Overlay */}
+            {hovered === "& Many More" && (
+              <div
+                className="absolute inset-0 rounded-2xl pointer-events-none"
+                style={{
+                  background:
+                    "radial-gradient(circle at 50% 30%, rgba(37,99,235,0.15) 0%, transparent 70%)",
+                }}
+              />
+            )}
+          </div>
         </div>
 
         {/* Footer Note */}
