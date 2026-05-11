@@ -646,7 +646,18 @@ export function PlansSection() {
             exit={{ opacity: 0 }}
             transition={{ duration: 0.2 }}
             id="plans-slider"
-            className="flex gap-6 overflow-x-auto scroll-smooth snap-x snap-mandatory pb-4 no-scrollbar"
+            className="
+flex
+gap-5
+overflow-x-auto
+scroll-smooth
+snap-x
+snap-mandatory
+pb-4
+no-scrollbar
+md:justify-start
+justify-start
+"
           >
             {plans.map((plan, index) => (
               <motion.div
@@ -661,7 +672,17 @@ export function PlansSection() {
                   y: -6,
                   boxShadow: `0 20px 50px ${activeProvider.color}35`,
                 }}
-                className="min-w-[320px] md:min-w-[360px] snap-center rounded-3xl relative overflow-hidden flex-shrink-0"
+                className="
+w-full
+max-w-[320px]
+sm:max-w-[340px]
+snap-center
+rounded-3xl
+relative
+overflow-hidden
+flex-shrink-0
+mx-auto
+"
                 style={{
                   background: plan.recommended
                     ? `linear-gradient(135deg, ${activeProvider.color}20, rgba(255,255,255,0.03))`
@@ -707,10 +728,10 @@ export function PlansSection() {
                   </div>
                 )}
 
-                <div className="p-7 relative z-10">
+                <div className="p-5 relative z-10">
                   {/* Name */}
                   <div className="mb-5">
-                    <h3 className="text-white text-2xl font-bold mb-3">
+                    <h3 className="text-white text-xl font-bold mb-3">
                       {plan.name}
                     </h3>
 
@@ -729,7 +750,7 @@ export function PlansSection() {
                   {/* Price */}
                   <div className="mb-6 pb-6 border-b border-white/10">
                     <div className="flex items-end gap-1">
-                      <span className="text-white text-5xl font-bold">
+                      <span className="text-white text-4xl font-bold">
                         {plan.price}
                       </span>
 

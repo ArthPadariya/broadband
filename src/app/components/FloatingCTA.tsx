@@ -12,54 +12,51 @@ export function FloatingCTA() {
   if (!visible) return null;
 
   return (
-    <div
-      className="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3"
-      style={{ filter: "drop-shadow(0 8px 32px rgba(0,0,0,0.3))" }}
-    >
-      {/* Phone button */}
-      <a
-        href="tel:8799527529"
-        className="flex items-center justify-center w-12 h-12 rounded-full text-white transition-all duration-200"
-        style={{
-          background: "linear-gradient(135deg, #0B57D0, #2563EB)",
-          boxShadow: "0 4px 20px rgba(37,99,235,0.4)",
-        }}
-        title="Call Now"
-        onMouseEnter={(e) => {
-          (e.currentTarget as HTMLElement).style.transform = "scale(1.1)";
-        }}
-        onMouseLeave={(e) => {
-          (e.currentTarget as HTMLElement).style.transform = "scale(1)";
-        }}
-      >
-        <Phone size={20} />
-      </a>
-
-      {/* WhatsApp button */}
+    <>
+      {/* WhatsApp Floating Button */}
       <a
         href="https://wa.me/918799527529"
         target="_blank"
         rel="noopener noreferrer"
-        className="flex items-center gap-2.5 px-4 py-3.5 rounded-full text-white font-semibold text-sm transition-all duration-200"
+        className="fixed bottom-24 right-4 z-[9999] flex items-center justify-center w-14 h-14 rounded-full transition-all duration-300"
         style={{
           background: "linear-gradient(135deg, #25D366, #128C7E)",
-          boxShadow: "0 4px 24px rgba(37,211,102,0.4)",
-          fontFamily: "'Inter', sans-serif",
+          boxShadow: "0 8px 28px rgba(37,211,102,0.45)",
         }}
         onMouseEnter={(e) => {
-          (e.currentTarget as HTMLElement).style.transform = "scale(1.05)";
-          (e.currentTarget as HTMLElement).style.boxShadow = "0 8px 32px rgba(37,211,102,0.55)";
+          e.currentTarget.style.transform = "scale(1.1)";
         }}
         onMouseLeave={(e) => {
-          (e.currentTarget as HTMLElement).style.transform = "scale(1)";
-          (e.currentTarget as HTMLElement).style.boxShadow = "0 4px 24px rgba(37,211,102,0.4)";
+          e.currentTarget.style.transform = "scale(1)";
         }}
       >
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-        </svg>
-        WhatsApp
+        <svg
+  width="28"
+  height="28"
+  viewBox="0 0 24 24"
+  fill="white"
+>
+  <path d="M20.52 3.48A11.8 11.8 0 0012.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L0 24l6.46-1.69a11.9 11.9 0 005.59 1.42h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.17-1.24-6.15-3.43-8.36zM12.07 21.3h-.01a9.4 9.4 0 01-4.78-1.31l-.34-.2-3.83 1 1.02-3.73-.22-.38a9.38 9.38 0 01-1.44-5c0-5.2 4.24-9.44 9.45-9.44 2.52 0 4.89.98 6.67 2.77a9.36 9.36 0 012.76 6.67c0 5.2-4.24 9.44-9.44 9.44zm5.18-7.08c-.28-.14-1.65-.81-1.9-.9-.26-.09-.45-.14-.64.14-.19.28-.73.9-.89 1.08-.16.19-.33.21-.61.07-.28-.14-1.18-.44-2.25-1.4-.83-.74-1.39-1.66-1.55-1.94-.16-.28-.02-.43.12-.57.12-.12.28-.33.42-.49.14-.17.19-.28.28-.47.09-.19.05-.35-.02-.49-.07-.14-.64-1.55-.88-2.13-.23-.55-.47-.47-.64-.48h-.55c-.19 0-.49.07-.75.35-.26.28-.98.96-.98 2.34 0 1.38 1 2.71 1.14 2.9.14.19 1.97 3 4.77 4.2.67.29 1.19.46 1.6.58.67.21 1.28.18 1.76.11.54-.08 1.65-.67 1.88-1.32.23-.65.23-1.2.16-1.32-.07-.12-.26-.19-.54-.33z" />
+</svg>
       </a>
-    </div>
+
+      {/* Phone Floating Button */}
+      <a
+        href="tel:8799527529"
+        className="fixed bottom-6 right-4 z-[9999] flex items-center justify-center w-14 h-14 rounded-full transition-all duration-300"
+        style={{
+          background: "linear-gradient(135deg, #0B57D0, #2563EB)",
+          boxShadow: "0 8px 28px rgba(37,99,235,0.45)",
+        }}
+        onMouseEnter={(e) => {
+          e.currentTarget.style.transform = "scale(1.1)";
+        }}
+        onMouseLeave={(e) => {
+          e.currentTarget.style.transform = "scale(1)";
+        }}
+      >
+        <Phone size={22} color="white" />
+      </a>
+    </>
   );
 }

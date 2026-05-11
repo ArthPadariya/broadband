@@ -13,7 +13,12 @@ const plansData = {
         data: "Unlimited",
         validity: "30 days",
         otts: [],
-        features: ["Unlimited Data", "30 Mbps Speed", "Free Router", "Email Support"],
+        features: [
+          "Unlimited Data",
+          "30 Mbps Speed",
+          "Free Router",
+          "Email Support",
+        ],
         highlighted: false,
       },
       {
@@ -23,7 +28,14 @@ const plansData = {
         data: "Unlimited",
         validity: "30 days",
         otts: ["JioCinema", "JioTV"],
-        features: ["Unlimited Data", "100 Mbps Speed", "Free Router", "JioCinema Premium", "JioTV Access", "Priority Support"],
+        features: [
+          "Unlimited Data",
+          "100 Mbps Speed",
+          "Free Router",
+          "JioCinema Premium",
+          "JioTV Access",
+          "Priority Support",
+        ],
         highlighted: true,
       },
       {
@@ -33,11 +45,20 @@ const plansData = {
         data: "Unlimited",
         validity: "30 days",
         otts: ["Netflix", "Prime Video", "Hotstar", "JioCinema"],
-        features: ["Unlimited Data", "150 Mbps Speed", "Free Router", "Netflix Basic", "Prime Video", "Disney+ Hotstar", "JioCinema Premium"],
+        features: [
+          "Unlimited Data",
+          "150 Mbps Speed",
+          "Free Router",
+          "Netflix Basic",
+          "Prime Video",
+          "Disney+ Hotstar",
+          "JioCinema Premium",
+        ],
         highlighted: false,
       },
     ],
   },
+
   "Airtel Xstream": {
     color: "#EF4444",
     plans: [
@@ -48,7 +69,12 @@ const plansData = {
         data: "Unlimited",
         validity: "30 days",
         otts: [],
-        features: ["Unlimited Data", "40 Mbps Speed", "Airtel Thanks Benefits", "Email Support"],
+        features: [
+          "Unlimited Data",
+          "40 Mbps Speed",
+          "Airtel Thanks Benefits",
+          "Email Support",
+        ],
         highlighted: false,
       },
       {
@@ -58,7 +84,14 @@ const plansData = {
         data: "Unlimited",
         validity: "30 days",
         otts: ["Hotstar", "SonyLiv"],
-        features: ["Unlimited Data", "100 Mbps Speed", "Disney+ Hotstar", "SonyLiv Premium", "Xstream Play", "24/7 Support"],
+        features: [
+          "Unlimited Data",
+          "100 Mbps Speed",
+          "Disney+ Hotstar",
+          "SonyLiv Premium",
+          "Xstream Play",
+          "24/7 Support",
+        ],
         highlighted: true,
       },
       {
@@ -68,12 +101,21 @@ const plansData = {
         data: "Unlimited",
         validity: "30 days",
         otts: ["Netflix", "Hotstar", "SonyLiv", "Prime Video"],
-        features: ["Unlimited Data", "200 Mbps Speed", "Netflix", "Disney+ Hotstar", "SonyLiv", "Prime Video", "Dedicated Support"],
+        features: [
+          "Unlimited Data",
+          "200 Mbps Speed",
+          "Netflix",
+          "Disney+ Hotstar",
+          "SonyLiv",
+          "Prime Video",
+          "Dedicated Support",
+        ],
         highlighted: false,
       },
     ],
   },
-  "GTPL": {
+
+  GTPL: {
     color: "#10B981",
     plans: [
       {
@@ -83,7 +125,12 @@ const plansData = {
         data: "Unlimited",
         validity: "30 days",
         otts: [],
-        features: ["Unlimited Data", "25 Mbps Speed", "Budget-Friendly", "Local Support"],
+        features: [
+          "Unlimited Data",
+          "25 Mbps Speed",
+          "Budget-Friendly",
+          "Local Support",
+        ],
         highlighted: false,
       },
       {
@@ -93,7 +140,14 @@ const plansData = {
         data: "Unlimited",
         validity: "30 days",
         otts: ["Zee5", "SonyLiv"],
-        features: ["Unlimited Data", "50 Mbps Speed", "Zee5 Premium", "SonyLiv Access", "Local Support", "Easy Upgrade"],
+        features: [
+          "Unlimited Data",
+          "50 Mbps Speed",
+          "Zee5 Premium",
+          "SonyLiv Access",
+          "Local Support",
+          "Easy Upgrade",
+        ],
         highlighted: true,
       },
       {
@@ -103,11 +157,19 @@ const plansData = {
         data: "Unlimited",
         validity: "30 days",
         otts: ["Zee5", "SonyLiv", "Hotstar"],
-        features: ["Unlimited Data", "100 Mbps Speed", "Zee5 Premium", "SonyLiv", "Disney+ Hotstar", "Priority Support"],
+        features: [
+          "Unlimited Data",
+          "100 Mbps Speed",
+          "Zee5 Premium",
+          "SonyLiv",
+          "Disney+ Hotstar",
+          "Priority Support",
+        ],
         highlighted: false,
       },
     ],
   },
+
   "You Broadband": {
     color: "#8B5CF6",
     plans: [
@@ -118,7 +180,12 @@ const plansData = {
         data: "Unlimited",
         validity: "30 days",
         otts: [],
-        features: ["Unlimited Data", "40 Mbps Speed", "Quick Setup", "Email Support"],
+        features: [
+          "Unlimited Data",
+          "40 Mbps Speed",
+          "Quick Setup",
+          "Email Support",
+        ],
         highlighted: false,
       },
       {
@@ -128,7 +195,14 @@ const plansData = {
         data: "Unlimited",
         validity: "30 days",
         otts: ["Prime Video", "Zee5"],
-        features: ["Unlimited Data", "75 Mbps Speed", "Prime Video", "Zee5 Access", "24/7 Support", "Free Installation"],
+        features: [
+          "Unlimited Data",
+          "75 Mbps Speed",
+          "Prime Video",
+          "Zee5 Access",
+          "24/7 Support",
+          "Free Installation",
+        ],
         highlighted: true,
       },
       {
@@ -138,7 +212,14 @@ const plansData = {
         data: "Unlimited",
         validity: "30 days",
         otts: ["Prime Video", "Hotstar", "Zee5"],
-        features: ["Unlimited Data", "150 Mbps Speed", "Prime Video", "Disney+ Hotstar", "Zee5 Premium", "Priority Support"],
+        features: [
+          "Unlimited Data",
+          "150 Mbps Speed",
+          "Prime Video",
+          "Disney+ Hotstar",
+          "Zee5 Premium",
+          "Priority Support",
+        ],
         highlighted: false,
       },
     ],
@@ -161,7 +242,7 @@ function PlanCard({
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.4, delay: index * 0.1 }}
-      className="relative flex flex-col h-full"
+      className="relative"
     >
       {plan.highlighted && (
         <div
@@ -172,12 +253,27 @@ function PlanCard({
           }}
         >
           <Star size={10} className="text-white fill-white" />
-          <span style={{ fontSize: "11px", color: "white", fontWeight: 700 }}>Recommended</span>
+          <span
+            style={{
+              fontSize: "11px",
+              color: "white",
+              fontWeight: 700,
+            }}
+          >
+            Recommended
+          </span>
         </div>
       )}
 
       <div
-        className="flex flex-col h-full rounded-2xl overflow-hidden transition-all duration-300 hover:translate-y-[-4px]"
+        className="
+          w-full
+          rounded-2xl
+          overflow-hidden
+          transition-all
+          duration-300
+          hover:translate-y-[-4px]
+        "
         style={{
           background: plan.highlighted
             ? "linear-gradient(135deg, #0F172A, #0B1120)"
@@ -190,9 +286,9 @@ function PlanCard({
             : "0 4px 20px rgba(0,0,0,0.06)",
         }}
       >
-        {/* Plan Header */}
+        {/* Header */}
         <div
-          className="p-6"
+          className="p-5"
           style={{
             borderBottom: plan.highlighted
               ? `1px solid ${color}20`
@@ -201,15 +297,27 @@ function PlanCard({
         >
           <div
             className="inline-flex px-2.5 py-1 rounded-lg mb-3"
-            style={{ background: color + "15", border: `1px solid ${color}30` }}
+            style={{
+              background: color + "15",
+              border: `1px solid ${color}30`,
+            }}
           >
-            <span style={{ fontSize: "12px", color, fontWeight: 600 }}>{plan.name}</span>
+            <span
+              style={{
+                fontSize: "12px",
+                color,
+                fontWeight: 600,
+              }}
+            >
+              {plan.name}
+            </span>
           </div>
+
           <div className="flex items-end gap-1">
             <span
               style={{
                 fontFamily: "Poppins, sans-serif",
-                fontSize: "40px",
+                fontSize: "36px",
                 fontWeight: 800,
                 lineHeight: 1,
                 color: plan.highlighted ? "white" : "#0F172A",
@@ -217,21 +325,24 @@ function PlanCard({
             >
               ₹{plan.price}
             </span>
+
             <span
               style={{
                 fontSize: "14px",
                 color: plan.highlighted ? "#64748B" : "#94A3B8",
-                paddingBottom: "6px",
+                paddingBottom: "5px",
               }}
             >
               /month
             </span>
           </div>
-          <div className="flex items-center gap-2 mt-3">
+
+          <div className="flex items-center gap-2 mt-3 flex-wrap">
             <Zap size={13} style={{ color }} />
+
             <span
               style={{
-                fontSize: "15px",
+                fontSize: "14px",
                 fontFamily: "Poppins, sans-serif",
                 fontWeight: 700,
                 color: plan.highlighted ? "#E2E8F0" : "#1E293B",
@@ -239,12 +350,13 @@ function PlanCard({
             >
               {plan.speed}
             </span>
+
             <span
               className="px-2 py-0.5 rounded-md"
               style={{
                 background: "#10B98115",
                 border: "1px solid #10B98130",
-                fontSize: "11px",
+                fontSize: "10px",
                 color: "#10B981",
                 fontWeight: 600,
               }}
@@ -255,16 +367,20 @@ function PlanCard({
         </div>
 
         {/* Features */}
-        <div className="p-6 flex-1">
+        <div className="p-5">
           <div className="space-y-2.5 mb-4">
             {plan.features.map((f) => (
               <div key={f} className="flex items-start gap-2.5">
                 <div
                   className="w-4 h-4 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0"
-                  style={{ background: color + "20", border: `1px solid ${color}40` }}
+                  style={{
+                    background: color + "20",
+                    border: `1px solid ${color}40`,
+                  }}
                 >
                   <Check size={9} style={{ color }} />
                 </div>
+
                 <span
                   style={{
                     fontSize: "13px",
@@ -280,10 +396,14 @@ function PlanCard({
 
           {plan.otts.length > 0 && (
             <div
-              className="p-3 rounded-xl mt-auto"
+              className="p-3 rounded-xl"
               style={{
-                background: plan.highlighted ? "rgba(255,255,255,0.04)" : "#F8FAFC",
-                border: plan.highlighted ? "1px solid rgba(255,255,255,0.07)" : "1px solid rgba(226,232,240,0.8)",
+                background: plan.highlighted
+                  ? "rgba(255,255,255,0.04)"
+                  : "#F8FAFC",
+                border: plan.highlighted
+                  ? "1px solid rgba(255,255,255,0.07)"
+                  : "1px solid rgba(226,232,240,0.8)",
               }}
             >
               <p
@@ -298,6 +418,7 @@ function PlanCard({
               >
                 OTT Included
               </p>
+
               <div className="flex flex-wrap gap-1.5">
                 {plan.otts.map((ott) => (
                   <span
@@ -306,7 +427,7 @@ function PlanCard({
                     style={{
                       background: color + "15",
                       border: `1px solid ${color}30`,
-                      fontSize: "11px",
+                      fontSize: "10px",
                       color,
                       fontWeight: 600,
                     }}
@@ -320,17 +441,19 @@ function PlanCard({
         </div>
 
         {/* CTA */}
-        <div className="px-6 pb-6">
+        <div className="px-5 pb-5">
           <a
             href="https://wa.me/918799527529?text=Hello!%20I'm%20interested%20in%20a%20broadband%20connection%20in%20Vadodara."
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center justify-center gap-2 w-full py-3 rounded-xl text-white transition-all duration-200 hover:opacity-90 hover:scale-[1.02]"
+            className="flex items-center justify-center gap-2 w-full py-3 rounded-xl transition-all duration-200 hover:opacity-90"
             style={{
               background: plan.highlighted
                 ? `linear-gradient(135deg, ${color}, ${color}CC)`
                 : `${color}15`,
-              border: plan.highlighted ? "none" : `1px solid ${color}30`,
+              border: plan.highlighted
+                ? "none"
+                : `1px solid ${color}30`,
               color: plan.highlighted ? "white" : color,
               fontSize: "14px",
               fontWeight: 600,
@@ -346,7 +469,8 @@ function PlanCard({
 }
 
 export default function Plans() {
-  const [activeProvider, setActiveProvider] = useState<ProviderKey>("Jio Fiber");
+  const [activeProvider, setActiveProvider] =
+    useState<ProviderKey>("Jio Fiber");
 
   const currentData = plansData[activeProvider];
 
@@ -372,10 +496,18 @@ export default function Plans() {
             }}
           >
             <Zap size={13} style={{ color: "#2563EB" }} />
-            <span style={{ fontSize: "13px", color: "#2563EB", fontWeight: 600 }}>
+
+            <span
+              style={{
+                fontSize: "13px",
+                color: "#2563EB",
+                fontWeight: 600,
+              }}
+            >
               Broadband Plans
             </span>
           </div>
+
           <h2
             style={{
               fontFamily: "Poppins, sans-serif",
@@ -389,7 +521,8 @@ export default function Plans() {
             Choose the{" "}
             <span
               style={{
-                background: "linear-gradient(135deg, #0B57D0, #00C2FF)",
+                background:
+                  "linear-gradient(135deg, #0B57D0, #00C2FF)",
                 WebkitBackgroundClip: "text",
                 WebkitTextFillColor: "transparent",
               }}
@@ -397,15 +530,22 @@ export default function Plans() {
               Perfect Plan
             </span>
           </h2>
+
           <p
             className="mt-3"
-            style={{ fontSize: "16px", color: "#64748B", maxWidth: "460px", margin: "12px auto 0" }}
+            style={{
+              fontSize: "16px",
+              color: "#64748B",
+              maxWidth: "460px",
+              margin: "12px auto 0",
+            }}
           >
-            Transparent pricing, zero hidden charges. All payments directly to the provider.
+            Transparent pricing, zero hidden charges.
+            All payments directly to the provider.
           </p>
         </motion.div>
 
-        {/* Provider Tabs */}
+        {/* Tabs */}
         <div className="flex flex-wrap justify-center gap-2 mb-10">
           {(Object.keys(plansData) as ProviderKey[]).map((provider) => (
             <button
@@ -417,17 +557,16 @@ export default function Plans() {
                   activeProvider === provider
                     ? `linear-gradient(135deg, ${plansData[provider].color}, ${plansData[provider].color}CC)`
                     : "white",
-                color: activeProvider === provider ? "white" : "#64748B",
+                color:
+                  activeProvider === provider
+                    ? "white"
+                    : "#64748B",
                 border:
                   activeProvider === provider
                     ? "none"
                     : "1px solid rgba(226,232,240,0.8)",
                 fontSize: "14px",
                 fontWeight: 600,
-                boxShadow:
-                  activeProvider === provider
-                    ? `0 4px 15px ${plansData[provider].color}40`
-                    : "0 2px 8px rgba(0,0,0,0.05)",
               }}
             >
               {provider}
@@ -435,7 +574,7 @@ export default function Plans() {
           ))}
         </div>
 
-        {/* Plans Grid */}
+        {/* Plans */}
         <AnimatePresence mode="wait">
           <motion.div
             key={activeProvider}
@@ -443,32 +582,43 @@ export default function Plans() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.2 }}
-            className="grid grid-cols-1 sm:grid-cols-3 gap-6 lg:gap-7 items-start"
+            className="
+              flex
+              flex-wrap
+              justify-center
+              gap-6
+            "
           >
             {currentData.plans.map((plan, i) => (
-              <div key={plan.name} className="pt-4">
-                <PlanCard plan={plan} color={currentData.color} index={i} />
+              <div
+                key={plan.name}
+                className="w-full max-w-[320px] pt-4"
+              >
+                <PlanCard
+                  plan={plan}
+                  color={currentData.color}
+                  index={i}
+                />
               </div>
             ))}
           </motion.div>
         </AnimatePresence>
 
-        {/* Note */}
+        {/* Footer Note */}
         <motion.div
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           className="mt-10 text-center"
         >
-          <p style={{ fontSize: "13px", color: "#94A3B8" }}>
-            💡 Prices are indicative. Final pricing confirmed by the provider.{" "}
-            <button
-              onClick={() => document.querySelector("#contact")?.scrollIntoView({ behavior: "smooth" })}
-              className="underline hover:text-blue-500 transition-colors"
-              style={{ color: "#2563EB" }}
-            >
-              Contact us for exact quotes
-            </button>
+          <p
+            style={{
+              fontSize: "13px",
+              color: "#94A3B8",
+            }}
+          >
+            💡 Prices are indicative. Final pricing confirmed
+            by the provider.
           </p>
         </motion.div>
       </div>
